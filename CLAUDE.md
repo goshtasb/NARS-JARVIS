@@ -57,3 +57,5 @@ Reference components live in sibling folders: `OpenNARS-for-Applications/`, `NAR
    - **Architectural pause** — If a task seems to require a complex architectural shift, **stop and propose a simpler alternative to the user first** (an `EnterPlanMode`/`AskUserQuestion` moment), rather than building the complex version.
    - **Before writing or modifying code, verify:** (a) does this directly and *exclusively* solve the immediate problem? (b) is there a way with fewer lines, files, or new concepts? (c) have I avoided all "just in case" logic and defensive abstractions?
    - This principle is a *check on* Principles 2–3, not a contradiction: modular decomposition and splitting god files are still required — but the trigger is *demonstrated* responsibility/reuse, never anticipated. When in doubt, do less.
+
+@AGENTS.md
